@@ -1,2 +1,4 @@
 .idea
 prettier
+node_modules
+dist
