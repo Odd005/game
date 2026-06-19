@@ -1,0 +1,45 @@
+[01:56:01] [LOG] [Network] WebSocket server is listening on port 443
+[01:56:01] [LOG] [Content] Loading base content-pack
+[01:56:01] [LOG] [Content] Loaded 10 entities
+[01:56:01] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\Starve.lol\Backend\compiled\command\commands\building\clean-building.js
+[01:56:06] [LOG] [SaveSystem] Loaded 4 players & 5 buildings & 0 crates
+[01:56:10] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:56:20] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:56:21] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:56:31] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:56:33] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:56:43] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:56:44] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:56:54] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:56:56] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:06] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:57:08] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:08] [LOG] [Network] 0.0.0.1 banned for 15s
+[01:57:18] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:57:18] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:18] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:57:18] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:18] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:57:19] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:19] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:57:19] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:19] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:57:19] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:19] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:57:20] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:25] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:26] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:26] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:26] [LOG] [Network] Connected with 0.0.0.1 ip
+[01:57:27] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:32] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:32] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:33] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:39] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:39] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:40] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:41] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:41] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:41] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:43] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:01:50] [LOG] [Network] Connected with 0.0.0.1 ip

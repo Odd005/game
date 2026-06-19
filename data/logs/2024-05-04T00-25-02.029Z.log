@@ -1,0 +1,11 @@
+[03:25:02] [LOG] [Network] WebSocket server is listening on port 443
+[03:25:02] [LOG] [Content] Loading base content-pack
+[03:25:02] [LOG] [Content] Loaded 10 entities
+[03:25:02] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\Starve.lol\Backend\compiled\command\commands\building\clean-building.js
+[03:25:07] [LOG] [SaveSystem] Loaded 3 players & 4 buildings & 2 crates
+[03:25:18] [LOG] [Network] Connected with 0.0.0.1 ip
+[03:25:28] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[03:25:29] [LOG] [Network] Connected with 0.0.0.1 ip
+[03:25:38] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[03:25:43] [LOG] [Network] Connected with 0.0.0.1 ip
+[03:25:53] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]

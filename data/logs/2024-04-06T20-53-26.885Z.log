@@ -1,0 +1,4 @@
+[23:53:26] [LOG] [Network] WebSocket server is listening on port 443
+[23:53:26] [LOG] [Content] Loading base content-pack
+[23:53:26] [LOG] [Content] Loaded 10 entities
+[23:53:26] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\nostarve-server-master\compiled\command\commands\building\clean-building.js

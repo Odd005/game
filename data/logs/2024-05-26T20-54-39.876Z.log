@@ -1,0 +1,37 @@
+[23:54:39] [LOG] [Network] WebSocket server is listening on port 443
+[23:54:39] [LOG] [Content] Loading base content-pack
+[23:54:39] [LOG] [Content] Loaded 10 entities
+[23:54:39] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\Starve.lol\Backend\compiled\command\commands\building\clean-building.js
+[23:54:45] [LOG] [SaveSystem] Loaded 3 players & 4 buildings & 0 crates
+[23:54:49] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:54:58] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[23:55:09] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:55:19] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[23:55:21] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:55:28] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[23:55:33] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:55:43] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[23:55:45] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:56:05] [LOG] [Command] Cyrax issued command: gm
+[23:56:16] [LOG] [Command] Cyrax issued command: g 4 baby_lava 1
+[23:56:31] [LOG] [Command] Cyrax issued command: g 4 90
+[23:58:07] [LOG] [Command] Cyrax issued command: g 4 18
+[23:58:09] [LOG] [Command] Cyrax issued command: g 4 75
+[00:04:39] [LOG] [SaveSystem] Saving 494 entities
+[00:06:47] [LOG] [Command] Cyrax issued command: g 4 95
+[00:14:40] [LOG] [SaveSystem] Saving 494 entities
+[00:24:40] [LOG] [SaveSystem] Saving 494 entities
+[00:34:41] [LOG] [SaveSystem] Saving 494 entities
+[00:44:41] [LOG] [SaveSystem] Saving 494 entities
+[00:54:42] [LOG] [SaveSystem] Saving 494 entities
+[01:04:42] [LOG] [SaveSystem] Saving 494 entities
+[01:14:43] [LOG] [SaveSystem] Saving 494 entities
+[01:24:43] [LOG] [SaveSystem] Saving 494 entities
+[01:34:44] [LOG] [SaveSystem] Saving 494 entities
+[01:43:38] [WARN] [TICKER] TPS: -0.7770007770007771 | DELTA: -1.287
+[01:44:45] [LOG] [SaveSystem] Saving 494 entities
+[01:48:06] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[01:48:07] [WARN] [TICKER] TPS: 1.6233766233766234 | DELTA: 0.616
+[03:09:40] [LOG] [SaveSystem] Saving 494 entities
+[03:09:40] [WARN] [TICKER] TPS: 0.00020460157117638538 | DELTA: 4887.548
+[03:09:40] [WARN] [TICKER] TPS: 5.74712643678161 | DELTA: 0.174

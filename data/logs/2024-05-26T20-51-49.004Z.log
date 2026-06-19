@@ -1,0 +1,29 @@
+[23:51:49] [LOG] [Network] WebSocket server is listening on port 443
+[23:51:49] [LOG] [Content] Loading base content-pack
+[23:51:49] [LOG] [Content] Loaded 10 entities
+[23:51:49] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\Starve.lol\Backend\compiled\command\commands\building\clean-building.js
+[23:51:54] [LOG] [SaveSystem] Loaded 3 players & 4 buildings & 1 crates
+[23:51:55] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:51:55] [LOG] Error
+    at Client.onMessage (C:\Users\user2\Desktop\Starve.lol\Backend\compiled\network\client.js:134:36)
+    at WebSocketServer.handleWebSocketMessage (C:\Users\user2\Desktop\Starve.lol\Backend\compiled\network\websocket.server.js:100:20)
+[23:51:57] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[23:52:03] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:52:12] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[23:52:22] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:52:31] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[23:52:37] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:52:47] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[23:52:50] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:53:00] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[23:53:09] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:53:19] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[23:53:21] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:53:21] [LOG] [Network] 0.0.0.1 banned for 15s
+[23:53:25] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[23:53:55] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:54:05] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[23:54:06] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:54:16] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[23:54:24] [LOG] [Network] Connected with 0.0.0.1 ip
+[23:54:34] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]

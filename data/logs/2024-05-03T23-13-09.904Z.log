@@ -1,0 +1,28 @@
+[02:13:09] [LOG] [Network] WebSocket server is listening on port 443
+[02:13:09] [LOG] [Content] Loading base content-pack
+[02:13:09] [LOG] [Content] Loaded 10 entities
+[02:13:09] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\Backend\compiled\command\commands\building\clean-building.js
+[02:13:15] [LOG] [SaveSystem] Loaded 3 players & 4 buildings & 0 crates
+[02:13:20] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:13:30] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[02:13:37] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:16:51] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[02:19:00] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:19:06] [LOG] [Command] Cyrax issued command: g 4 75
+[02:19:09] [LOG] [Command] Cyrax issued command: g 4 18
+[02:19:23] [LOG] [Command] Cyrax issued command: g 4 95
+[02:21:05] [LOG] [DROP] Cyrax|4 x2 WHEAT_SEED
+[02:22:11] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[02:23:10] [LOG] [SaveSystem] Saving 495 entities
+[02:27:51] [WARN] [TICKER] TPS: 9.708737864077671 | DELTA: 0.103
+[02:33:09] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:33:10] [LOG] [SaveSystem] Saving 495 entities
+[02:33:17] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[02:34:18] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:34:24] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[02:34:32] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:34:42] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[02:34:47] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:34:57] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[02:35:02] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:35:12] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]

@@ -1,0 +1,12 @@
+[00:28:55] [LOG] [Network] WebSocket server is listening on port 443
+[00:28:55] [LOG] [Content] Loading base content-pack
+[00:28:55] [LOG] [Content] Loaded 10 entities
+[00:28:55] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\Backend\compiled\command\commands\building\clean-building.js
+[00:29:00] [LOG] [SaveSystem] Loaded 3 players & 4 buildings & 0 crates
+[00:29:08] [LOG] [Network] Connected with 0.0.0.1 ip
+[00:29:21] [LOG] [Command] Cyrax issued command: g 4 81
+[00:29:24] [LOG] [Command] Cyrax issued command: g 4 18
+[00:30:52] [LOG] [Command] Cyrax issued command: g 4 165
+[00:32:51] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[00:38:55] [LOG] [SaveSystem] Saving 494 entities
+[00:48:55] [LOG] [SaveSystem] Saving 494 entities

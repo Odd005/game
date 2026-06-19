@@ -1,0 +1,4 @@
+[22:15:52] [LOG] [Network] WebSocket server is listening on port 443
+[22:15:52] [LOG] [Content] Loading base content-pack
+[22:15:52] [LOG] [Content] Loaded 10 entities
+[22:15:52] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\Starve.lol\Backend\compiled\command\commands\building\clean-building.js

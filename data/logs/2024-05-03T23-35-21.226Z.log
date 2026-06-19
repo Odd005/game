@@ -1,0 +1,32 @@
+[02:35:21] [LOG] [Network] WebSocket server is listening on port 443
+[02:35:21] [LOG] [Content] Loading base content-pack
+[02:35:21] [LOG] [Content] Loaded 10 entities
+[02:35:21] [ERROR] [CommandSystem] Invalid command from path: C:\Users\user2\Desktop\Backend\compiled\command\commands\building\clean-building.js
+[02:35:26] [LOG] [SaveSystem] Loaded 3 players & 4 buildings & 0 crates
+[02:35:29] [LOG] [Network] Connected with 0.0.0.1 ip
+[02:35:53] [LOG] [Command] Cyrax issued command: g 4 75
+[02:35:54] [LOG] [Command] Cyrax issued command: g 4 95
+[02:35:57] [LOG] [Command] Cyrax issued command: g 4 18
+[02:36:10] [LOG] [Command] Cyrax issued command: g 4 baby_lava 1
+[02:37:59] [LOG] [Command] Cyrax issued command: gm
+[02:39:33] [LOG] [CHAT] <Cyrax|4>: цццц
+[02:40:34] [WARN] [TICKER] TPS: 8.695652173913043 | DELTA: 0.115
+[02:42:40] [LOG] [Command] Cyrax issued command: g 4 186
+[02:42:40] [LOG] [Command] Cyrax issued command: g 4 186
+[02:45:21] [LOG] [SaveSystem] Saving 495 entities
+[02:50:57] [LOG] [Command] Cyrax issued command: g 4 158
+[02:50:58] [LOG] [Command] Cyrax issued command: g 4 157
+[02:50:58] [LOG] [Command] Cyrax issued command: g 4 159
+[02:50:58] [LOG] [Command] Cyrax issued command: g 4 159
+[02:51:04] [LOG] [Command] Cyrax issued command: g 4 165
+[02:55:22] [LOG] [SaveSystem] Saving 495 entities
+[03:05:23] [LOG] [SaveSystem] Saving 496 entities
+[03:11:26] [LOG] [Command] Cyrax issued command: gm
+[03:11:27] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[03:11:49] [LOG] [Network] Connected with 0.0.0.1 ip
+[03:11:58] [LOG] [Command] Cyrax issued command: gs 1000000
+[03:12:02] [LOG] [Command] Cyrax issued command: gs 100000000
+[03:12:44] [LOG] [Network] Disconnected with 0.0.0.1 ip 1006 [object ArrayBuffer]
+[03:12:49] [LOG] [Network] Connected with 0.0.0.1 ip
+[03:12:58] [LOG] [Network] Disconnected with 0.0.0.1 ip 1001 [object ArrayBuffer]
+[03:15:23] [LOG] [SaveSystem] Saving 497 entities
